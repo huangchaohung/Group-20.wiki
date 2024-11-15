@@ -6,7 +6,7 @@ Banks face challenges in targeting marketing effectively due to limited personal
 - **Data Scientists (Group B)**: Ho Kah Poh Michaen, Dominic Cheong Cheng Hung, Lim Ting Kai, Leo Zhen Yu Melvin
 
 ## Quick Links to Key Sections
-- [Business Understanding](#business-understanding)
+- [Business Understanding](https://github.com/huangchaohung/Group-20/wiki/1.-Business-Understanding)
 - [Company Analysis](#company-analysis)
 - [Industry Analysis](#industry-analysis)
 - [Competitive Landscape](#competitive-landscape)
