@@ -19,4 +19,4 @@ Banks face challenges in targeting marketing effectively due to limited personal
 - [6.5. Subgroup B Question 1: Recommendation System](https://github.com/huangchaohung/Group-20/wiki/6.5.-Subgroup-B-Question-1:-Recommendation-System)
 - [6.6. Subgroup B Question 2: Marketing Campaigns](https://github.com/huangchaohung/Group-20/wiki/6.6.-Subgroup-B-Question-2:-Marketing-Campaigns)
 - [6.7. Subgroup B Question 3: ROI Prediction For Marketing Campaigns](https://github.com/huangchaohung/Group-20/wiki/6.7.-Subgroup-B-Question-3:-ROI-Prediction-For-Marketing-Campaigns)
-- [7. Recommendations, Future Work, Lessons Learned, Appendices](https://github.com/huangchaohung/Group-20/wiki/7.-Recommendations,-Future-Work,-Lessons-Learned,-Appendices)
+- [7. Future Work, Lessons Learned, Appendices](https://github.com/huangchaohung/Group-20/wiki/7.-Future-Work,-Lessons-Learned,-Appendices)
