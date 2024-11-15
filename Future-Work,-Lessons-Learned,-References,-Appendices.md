@@ -1,3 +1,4 @@
+# Future Work
 ## Areas for Further Research
 - Investigate new data sources for more detailed customer profiles.
 
